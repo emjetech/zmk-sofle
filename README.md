@@ -12,7 +12,7 @@ Video fork repository :
 [Tutorial Mapping ZMK](https://youtu.be/cAi5pnkz48M)
 
 
-#Untuk Variant Dongle cukup plug saja USB Cable di Dongle sebagai central!!!#
+# Untuk Variant Dongle cukup plug saja USB Cable di Dongle sebagai central!!!
 
 
 
