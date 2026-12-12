@@ -1,7 +1,7 @@
 
 ZMK Sofle untuk Super Mini / Promicro Wireless NRF52840.
 [ZMK STUDIO](https://zmk.studio/)
-Ada update baru ZMK Studio remapping tanpa perlu di flash 
+Ada update baru ZMK Studio remapping tanpa perlu di flash
 
 [Full Dokumentasi ZMK](https://zmk.dev/docs)
 
@@ -10,6 +10,10 @@ Tools :
 [ZMK Keymap Editor](https://nickcoutsos.github.io/keymap-editor/)
 Video fork repository :
 [Tutorial Mapping ZMK](https://youtu.be/cAi5pnkz48M)
+
+
+#Untuk Variant Dongle cukup plug saja USB Cable di Dongle sebagai central!!!#
+
 
 
 Prosedur Reset Keyboard Split
